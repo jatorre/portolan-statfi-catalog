@@ -1,0 +1,32 @@
+{
+  "id": "paavo_vaesto",
+  "title": "Postal-area demographics",
+  "description": "Statistics Finland Paavo: population, income, employment, age.",
+  "keywords": [
+    "demographics",
+    "population",
+    "income",
+    "employment",
+    "statistics"
+  ],
+  "bbox": [
+    24.15,
+    60.08,
+    24.8,
+    60.4
+  ],
+  "license": "CC-BY-4.0",
+  "provider": "Statistics Finland",
+  "semantics": {
+    "spec": "Open Semantic Interchange",
+    "label": "Postal-area demographics",
+    "describes": "Statistics Finland Paavo: population, income, employment, age.",
+    "answers": "population, income & employment by postal area",
+    "unit": "persons / EUR"
+  },
+  "representation": "iceberg",
+  "tables": [
+    "v2.statfi_paavo",
+    "v3.statfi_paavo"
+  ]
+}

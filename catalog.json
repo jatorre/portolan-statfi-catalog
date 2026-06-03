@@ -1,0 +1,67 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "statfi",
+  "title": "📊 Statistics Finland (Tilastokeskus) (Portolan catalog)",
+  "description": "A Portolan catalog: git-sourced STAC + Apache Iceberg metadata, published to object storage as a static Iceberg REST catalog (ATTACH) + STAC + OGC API - Records + direct download. Data from Statistics Finland (Tilastokeskus).",
+  "portolan:catalog_type": "iceberg-rest-static",
+  "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog",
+  "portolan:datasets": 2,
+  "portolan:contributions": {
+    "via": "github",
+    "repo": "https://github.com/jatorre/portolan-statfi-catalog",
+    "issues_url": "https://github.com/jatorre/portolan-statfi-catalog/issues",
+    "accepts": [
+      "issue",
+      "pull_request"
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/records/catalog.json",
+      "type": "application/json",
+      "title": "Same catalogue as OGC API - Records"
+    },
+    {
+      "rel": "feedback",
+      "href": "https://github.com/jatorre/portolan-statfi-catalog/issues",
+      "type": "text/html",
+      "title": "Report issues or contribute data"
+    },
+    {
+      "rel": "item",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/items/paavo_vaesto.json",
+      "type": "application/geo+json",
+      "title": "Postal-area demographics"
+    },
+    {
+      "rel": "item",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/items/vaestoruutu_1km.json",
+      "type": "application/geo+json",
+      "title": "Population grid · 1 km"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          24.15,
+          60.08,
+          24.8,
+          60.4
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "publisher": "Statistics Finland (Tilastokeskus)",
+  "alias": "statfi",
+  "flag": "📊",
+  "repo": "https://github.com/jatorre/portolan-statfi-catalog",
+  "s3_endpoint": "https://8et4c.upcloudobjects.com",
+  "bucket_path": "carto-ogc-connect-helsinki/repo/portolan-statfi-catalog",
+  "public_base": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog",
+  "mc_alias": "upcloud",
+  "rest_prefix": "sdi",
+  "data_provider": "Statistics Finland (Tilastokeskus)",
+  "data_license": "CC-BY-4.0",
+  "contributions_repo": "https://github.com/jatorre/portolan-statfi-catalog",
+  "contributions_issues_url": "https://github.com/jatorre/portolan-statfi-catalog/issues"
+}
