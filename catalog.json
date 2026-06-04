@@ -1,67 +1,48 @@
 {
   "type": "Catalog",
-  "stac_version": "1.0.0",
-  "id": "statfi",
-  "title": "📊 Statistics Finland (Tilastokeskus) (Portolan catalog)",
-  "description": "A Portolan catalog: git-sourced STAC + Apache Iceberg metadata, published to object storage as a static Iceberg REST catalog (ATTACH) + STAC + OGC API - Records + direct download. Data from Statistics Finland (Tilastokeskus).",
-  "portolan:catalog_type": "iceberg-rest-static",
-  "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog",
-  "portolan:datasets": 2,
-  "portolan:contributions": {
-    "via": "github",
-    "repo": "https://github.com/jatorre/portolan-statfi-catalog",
-    "issues_url": "https://github.com/jatorre/portolan-statfi-catalog/issues",
-    "accepts": [
-      "issue",
-      "pull_request"
-    ]
-  },
+  "id": "statfi-ref",
+  "stac_version": "1.1.0",
+  "description": "Official statistics published as a git-backed Portolan catalog.",
   "links": [
     {
       "rel": "root",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/catalog.json",
-      "type": "application/json"
-    },
-    {
-      "rel": "self",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/catalog.json",
-      "type": "application/json"
-    },
-    {
-      "rel": "alternate",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/records/catalog.json",
+      "href": "./catalog.json",
       "type": "application/json",
-      "title": "Same catalogue as OGC API - Records"
+      "title": "Statistics Finland (Tilastokeskus)"
     },
     {
-      "rel": "feedback",
+      "rel": "child",
+      "href": "./paavo_vaesto/collection.json"
+    },
+    {
+      "rel": "child",
+      "href": "./vaestoruutu_1km/collection.json"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/jatorre/portolan-statfi-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
       "href": "https://github.com/jatorre/portolan-statfi-catalog/issues",
       "type": "text/html",
-      "title": "Report issues or contribute data"
+      "title": "Report issues / request data"
     },
     {
-      "rel": "item",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/items/paavo_vaesto.json",
-      "type": "application/geo+json",
-      "title": "Postal-area demographics"
-    },
-    {
-      "rel": "item",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-statfi-catalog/items/vaestoruutu_1km.json",
-      "type": "application/geo+json",
-      "title": "Population grid · 1 km"
+      "rel": "monitor",
+      "href": "https://github.com/jatorre/portolan-statfi-catalog/commits/main.atom",
+      "type": "application/atom+xml",
+      "title": "Change feed"
     }
   ],
-  "extent": {
-    "spatial": {
-      "bbox": [
-        [
-          24.15,
-          60.08,
-          24.8,
-          60.4
-        ]
-      ]
-    }
-  }
+  "title": "Statistics Finland (Tilastokeskus)",
+  "stac_extensions": [
+    "https://portolan-sdi.github.io/git-backed-catalog/v1.0.0/schema.json"
+  ],
+  "git:repository": "https://github.com/jatorre/portolan-statfi-catalog",
+  "git:ref": "main",
+  "git:provider": "github",
+  "git:sovereign": false
 }

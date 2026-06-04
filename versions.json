@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "statfi-ref",
+  "created": "2026-06-04T07:56:55.684212+00:00",
+  "collections": {
+    "paavo_vaesto": {
+      "current_version": "1.0.0",
+      "updated": "2026-06-04T07:56:56.301212+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 249878
+    },
+    "vaestoruutu_1km": {
+      "current_version": "1.0.0",
+      "updated": "2026-06-04T07:56:56.302837+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 78832
+    }
+  },
+  "updated": "2026-06-04T07:56:56.302837+00:00"
+}

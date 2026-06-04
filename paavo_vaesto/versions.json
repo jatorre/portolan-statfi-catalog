@@ -1,0 +1,22 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-06-04T07:56:56.300951Z",
+      "breaking": false,
+      "assets": {
+        "paavo_vaesto.parquet": {
+          "sha256": "cf43b12d93ad652a8115d06c3a4286fe036f1415692ac2f8dd5c0dfff13bbb4a",
+          "size_bytes": 249878,
+          "href": "paavo_vaesto/paavo_vaesto.parquet",
+          "mtime": 1780559814.2879243
+        }
+      },
+      "changes": [
+        "paavo_vaesto.parquet"
+      ]
+    }
+  ]
+}

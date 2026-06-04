@@ -1,0 +1,22 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-06-04T07:56:56.302646Z",
+      "breaking": false,
+      "assets": {
+        "vaestoruutu_1km.parquet": {
+          "sha256": "34aeec24a4edca00d54a2ac52d04ad58de456662079fac2b09fcf245f40520c8",
+          "size_bytes": 78832,
+          "href": "vaestoruutu_1km/vaestoruutu_1km.parquet",
+          "mtime": 1780559815.2036643
+        }
+      },
+      "changes": [
+        "vaestoruutu_1km.parquet"
+      ]
+    }
+  ]
+}
